@@ -1,0 +1,30 @@
+{
+  "name": "gamelog",
+  "version": "1.0.0",
+  "description": "This is the backend for GameLog, a Node.js and Express-based application that helps users track and manage their video game collections, playtime and favorite gaming platforms.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": [
+    "games",
+    "game.log",
+    "Node.js",
+    "Express"
+  ],
+  "author": "Isabel Lovera",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.16.0"
+  },
+  "type": "module",
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
